@@ -25,7 +25,7 @@ public class UserService {
     public boolean saveNewUser(User myEntry){
         try{
             myEntry.setPassword(passwordEncoder.encode(myEntry.getPassword()));
-            myEntry.setRoles(Arrays.asList("USER"));
+            myEntry.setRoles(Arrays.asList("ADMIN"));
             userRepository.save(myEntry);
             return true;
         } catch (Exception e) {

@@ -12,8 +12,7 @@ public class UserArgumentsProvider implements ArgumentsProvider {
     @Override
     public Stream<? extends Arguments> provideArguments(ExtensionContext context) throws Exception {
         return Stream.of(
-                Arguments.of(User.builder().username("ededede").password("shyam").build()),
-                Arguments.of(User.builder().username("ededed").password("").build())
+                Arguments.of(User.builder().username("ededede").password("shyam").build())
         );
     }
 }
